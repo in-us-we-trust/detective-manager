@@ -231,6 +231,7 @@ class OrchestratorServiceImplTest {
     assertEquals(
         "La persona está armada. Persona reconocida: Juan Pérez",
         notification.getValue().getMessage());
+    assertEquals(UUID.fromString(TRACK_ID), notification.getValue().getTrackId());
   }
 
   @Test

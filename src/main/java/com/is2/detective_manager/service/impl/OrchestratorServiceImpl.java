@@ -423,6 +423,7 @@ public class OrchestratorServiceImpl implements OrchestratorService {
         IntruderNotificationMessageDto.builder()
             .severity("high")
             .tags(List.of("danger", "doorbell"))
+            .trackId(trackId)
             .deviceId(deviceId)
             .time(OffsetDateTime.now().format(DateTimeFormatter.ISO_INSTANT))
             .title("Peligro detectado")

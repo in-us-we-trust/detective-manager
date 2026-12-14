@@ -11,6 +11,7 @@ public class IntruderNotificationMessageDto {
 
   private String severity;
   private List<String> tags;
+  private UUID trackId;
   private UUID deviceId;
   private String time;
   private String title;
